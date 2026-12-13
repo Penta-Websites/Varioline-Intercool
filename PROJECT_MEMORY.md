@@ -2,6 +2,9 @@
 
 ## Summary
 - **Project Path**: `d:\My-Work\Ai-Websites\Varioline-Intercool`
+- **Repositories & Live URLs**:
+  - **Penta-Websites**: [https://penta-websites.github.io/Varioline-Intercool/](https://penta-websites.github.io/Varioline-Intercool/) (`https://github.com/Penta-Websites/Varioline-Intercool.git`, remote `origin`, GitHub Pages active on `main`)
+  - **Pixel-Force**: [https://pixel-force.github.io/Varioline-Intercool/](https://pixel-force.github.io/Varioline-Intercool/) (`https://github.com/Pixel-Force/Varioline-Intercool.git`, remote `pixel`, GitHub Pages active on `main`)
 - **Design Direction**: Bright, authoritative corporate industrial WordPress theme using Varioline Intercool's brand palette (`#0d5ca2` Brand Blue, `#0a2540` Navy, `#ffffff` & `#f1f6fa` crisp light surfaces, `#0f9d58` Eco Green) with `Poppins` + `Inter` + `JetBrains Mono`.
 - **Content & Assets Extracted from `variolineintercool.com`**:
   - `88` models (`73` Commercial across 8 categories, `15` Household across 3 categories) stored in `js/products-data.js` with full technical specifications and local product images in `images/products/` (4 models without source photos render clean SVG blueprints).

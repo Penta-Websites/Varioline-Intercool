@@ -13,6 +13,10 @@ A fast, responsive, zero-dependency corporate website built for **Varioline Inte
 - `careers.html` — HR culture statement, open department cards, and online CV application form.
 - `contact.html` — Lahore Head Office & Factory (`3-KM Kahna Kacha Road`), 4 Regional Sales Offices (`Rawalpindi`, `Lahore`, `Faisalabad`, `Karachi`), unified helpline (`+92-311-54-99-999`), and RFQ form auto-populated from the Quote Cart.
 
+## Live Demos
+- **Penta-Websites**: https://penta-websites.github.io/Varioline-Intercool/
+- **Pixel-Force**: https://pixel-force.github.io/Varioline-Intercool/
+
 ## Local Preview
 ```powershell
 python -m http.server 8765 --directory "d:\My-Work\Ai-Websites\Varioline-Intercool"
