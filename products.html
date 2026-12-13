@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products (88 Models) — Varioline Intercool</title>
+  <meta name="description" content="Complete Varioline Intercool product catalog: Commercial Coolers, Conservators, Food Services, Meat Chillers, Milk Chillers, Counter Tops, Back Bar Coolers, Chest Freezers, Refrigerators &amp; Water Dispensers.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Products</span></div>
+        <h1 class="heading-xl">Our Products</h1>
+        <p class="lead-text" style="color:#e2e8f0;margin-top:10px;max-width:740px;">
+          Explore all 88 commercial and household refrigeration models—filter by division, category, or refrigerant, inspect printable spec sheets, compare models side by side, and build your quote list.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="toolbar-row">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input type="text" id="catalogSearch" class="input-field" placeholder="Search model (e.g. SVC-1000SY, PPG-26F, HMC-2400, 1000 Ltr, R-290)...">
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              <select id="refrigerantFilter" class="select-field" style="width:auto;min-width:170px;" aria-label="Filter by refrigerant">
+                <option value="all">All Refrigerants</option>
+                <option value="eco">Eco R-290 / R-600a</option>
+                <option value="r134a">R-134a Standard</option>
+                <option value="r404a">R-404A Heavy Duty</option>
+              </select>
+
+              <select id="catalogSort" class="select-field" style="width:auto;min-width:160px;" aria-label="Sort models">
+                <option value="featured">Sort: Featured</option>
+                <option value="az">Model: A → Z</option>
+                <option value="za">Model: Z → A</option>
+                <option value="cap-desc">Capacity: High → Low</option>
+              </select>
+
+              <div style="display:inline-flex;gap:6px;">
+                <button type="button" id="viewGridBtn" class="filter-pill is-active">Grid View</button>
+                <button type="button" id="viewTableBtn" class="filter-pill">Spec Table</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="toolbar-row">
+            <div class="filter-pills" id="segmentPills">
+              <button type="button" class="filter-pill is-active" data-seg="all">All Products (88)</button>
+              <button type="button" class="filter-pill" data-seg="commercial">Commercial (73)</button>
+              <button type="button" class="filter-pill" data-seg="household">Household (15)</button>
+            </div>
+            <span class="mono" id="catalogCountLabel" style="font-size:0.82rem;color:var(--text-muted);">Showing 88 of 88 models</span>
+          </div>
+
+          <div class="filter-pills" id="categoryPills"></div>
+        </div>
+
+        <div id="catalogResultsHost"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

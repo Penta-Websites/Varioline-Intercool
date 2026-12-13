@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suppliers — Varioline Intercool</title>
+  <meta name="description" content="Doing business with Varioline Intercool: ethical supplier selection, supply chain sustainability collaboration, Business Ethics Policy, and How to Invoice Us.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Suppliers</span></div>
+        <h1 class="heading-xl">Suppliers</h1>
+        <p class="lead-text" style="color:#e2e8f0;margin-top:10px;max-width:760px;">
+          Doing Business with Varioline Intercool — Building successful, ethical, and sustainable supply chain relationships.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;">
+          <div style="display:flex;flex-direction:column;gap:20px;">
+            <div class="wp-card">
+              <span class="section-kicker">Supplier Philosophy</span>
+              <h2 class="heading-md" style="margin-bottom:12px;">Doing Business with Varioline Intercool</h2>
+              <p style="color:var(--text-body);margin-bottom:14px;">
+                Varioline Intercool understands the importance of collaboration in the business world hence we make sure we do it to the best of our abilities by developing professional relationships with the suppliers. We, as a company, are well aware of the ethical conundrums that the corporate industry is facing, thus realize our social responsibility towards the community.
+              </p>
+              <p style="color:var(--text-body);">
+                So, we choose the best suppliers who meet our needs and help our business grow even further keeping in mind our duties towards society. We do not pick the suppliers who cost us less, but we thoroughly analyze their social standing and principles and make sure that we are on the same page. We never compromise on quality and ethical values. Our business partners are chosen, keeping in mind that the collaboration holds up to our expectations and benefits our valuable clients.
+              </p>
+            </div>
+
+            <div class="wp-card">
+              <h3 class="heading-md" style="margin-bottom:10px;">Working Together – Building Successful Relationships</h3>
+              <p style="color:var(--text-body);margin-bottom:18px;">
+                We believe collaboration and innovation across our supply chain are critical to allow us to deliver our sustainability targets. Together with our suppliers, we aim at creating mutual value. Equally, we are committed to engaging and working with business partners that will help us deliver our ambitious sustainability plan.
+              </p>
+              <div style="font-weight:700;font-size:0.86rem;text-transform:uppercase;color:var(--brand-blue);margin-bottom:10px;">Further Resources</div>
+              <div style="display:flex;flex-direction:column;gap:10px;">
+                <a href="https://variolineintercool.com/wp-content/uploads/2020/09/Anti-Bribery-Corruption-Policy.pdf" target="_blank" rel="noopener" class="btn btn--secondary" style="justify-content:space-between;">
+                  <span>Business Ethics Policy (Anti-Bribery &amp; Corruption PDF)</span><span>↗</span>
+                </a>
+                <a href="https://variolineintercool.com/wp-content/uploads/2020/09/How-to-invoice-us.pdf" target="_blank" rel="noopener" class="btn btn--secondary" style="justify-content:space-between;">
+                  <span>How to Invoice Us (PDF)</span><span>↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="wp-card" id="supplierForm">
+            <span class="section-kicker">Vendor Onboarding</span>
+            <h3 class="heading-md" style="margin-bottom:16px;">Supplier Registration</h3>
+            <div class="form-grid">
+              <div class="form-group"><label class="form-label" for="supCompany">Company Name</label><input id="supCompany" class="input-field" required placeholder="Legal entity name"></div>
+              <div class="form-group">
+                <label class="form-label" for="supCategory">Supply Category</label>
+                <select id="supCategory" class="select-field">
+                  <option>Compressors &amp; Cooling Components</option>
+                  <option>Low-E Glass &amp; Doors</option>
+                  <option>Sheet Metal &amp; Coatings</option>
+                  <option>Electronics / LED / EMD</option>
+                  <option>Packaging &amp; Logistics</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label" for="supEmail">Business Email</label><input id="supEmail" type="email" class="input-field" required placeholder="vendor@company.com"></div>
+              <div class="form-group"><label class="form-label" for="supIso">Certifications</label><input id="supIso" class="input-field" placeholder="ISO 9001, Sedex, etc."></div>
+              <div class="form-group form-group--full"><label class="form-label" for="supNotes">Company Profile &amp; Ethics Compliance</label><textarea id="supNotes" class="textarea-field" rows="4" placeholder="Describe your product lines, manufacturing capacity, and quality compliance..."></textarea></div>
+            </div>
+            <button type="submit" class="btn btn--primary" style="margin-top:16px;width:100%;">Submit Supplier Profile →</button>
+            <div id="supplierSuccess" style="display:none;margin-top:14px;padding:12px;border-radius:var(--radius-sm);background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;font-size:0.9rem;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("supplierForm")?.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const ref = "SUP-" + Math.floor(10000 + Math.random() * 90000);
+      const box = document.getElementById("supplierSuccess");
+      box.style.display = "block";
+      box.innerHTML = `<strong>Vendor Profile Submitted (${ref})</strong> — Our Procurement &amp; Compliance desk will review your details.`;
+      window.VariolineApp?.showToast(`Supplier profile ${ref} submitted`);
+      this.reset();
+    });
+  </script>
+</body>
+</html>

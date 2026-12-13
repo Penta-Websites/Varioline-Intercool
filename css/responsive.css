@@ -1,0 +1,84 @@
+/* ==========================================================================
+   VARIOLINE INTERCOOL — responsive.css
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .nav-links,
+  .nav-cta-desktop {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .wp-hero__inner,
+  .lccp-grid,
+  .modal-spec-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kpi-item {
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .top-utility-bar {
+    display: none;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .form-grid,
+  .category-grid,
+  .kpi-grid,
+  .calc-results {
+    grid-template-columns: 1fr;
+  }
+
+  .kpi-item {
+    border-right: none;
+  }
+
+  .hero-showcase__specs {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-tray {
+    border-radius: var(--radius-md);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-inner {
+    height: 66px;
+  }
+
+  .brand-logo img {
+    height: 34px;
+  }
+
+  .product-card__actions {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varioline Intercool — Commercial &amp; Household Refrigeration Solutions</title>
+  <meta name="description" content="Varioline Intercool offers a complete range of commercial and household refrigeration solutions for the food and beverage industry globally since 1995.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <!-- 1. FULL-WIDTH CORPORATE HERO SLIDER + VIDEO -->
+    <section class="wp-hero">
+      <video class="wp-hero__video" autoplay muted loop playsinline poster="images/factory-plant.jpg">
+        <source src="images/media/cover-video.mp4" type="video/mp4">
+      </video>
+      <div class="wp-hero__overlay"></div>
+
+      <div class="container wp-hero__inner">
+        <div>
+          <div class="hero-slide is-active">
+            <span class="hero-badge">Varioline Intercool Pakistan (Pvt.) Ltd. · Est. 1995</span>
+            <h1 class="heading-xl">Complete Refrigeration Solutions for Food &amp; Beverage Leaders</h1>
+            <p class="lead-text" style="color:#e2e8f0;margin-top:16px;max-width:620px;">
+              Varioline Intercool offers a diverse portfolio of 88+ commercial and household refrigeration units—built with highly efficient manufacturing and environmentally friendly components to ensure the lowest total cost of ownership.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
+              <a href="products.html" class="btn btn--white">Explore Our Products (88)</a>
+              <a href="contact.html" class="btn btn--outline-white">Request Bulk Quote</a>
+            </div>
+          </div>
+
+          <div class="hero-slide">
+            <span class="hero-badge">International Quality &amp; Compliance</span>
+            <h2 class="heading-xl">ISO 9001, 14001, 45001, CE &amp; Global Export Standards</h2>
+            <p class="lead-text" style="color:#e2e8f0;margin-top:16px;max-width:620px;">
+              Partnered with V-Line Europe (Hannover, Germany), certified by Lloyd's Register UKAS, IAS ISO 13485:2016, Sedex, SASO, SABS, and NOM—serving 23+ countries across Asia, Europe, Africa, the Middle East, and the Americas.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
+              <a href="about.html" class="btn btn--white">About Varioline Intercool</a>
+              <a href="about.html#certifications" class="btn btn--outline-white">View Certifications</a>
+            </div>
+          </div>
+
+          <div class="hero-slide">
+            <span class="hero-badge">Sustainability &amp; LCCP Engineering</span>
+            <h2 class="heading-xl">Eco-Friendly R-290 &amp; Cyclopentane Cooling Technology</h2>
+            <p class="lead-text" style="color:#e2e8f0;margin-top:16px;max-width:620px;">
+              Combining Energy Management Devices, Electronic Motors, Low-Maintenance Condensers, High-Efficiency Glass Doors, and LED lighting to minimize environmental impact through Life Cycle Cost Projection (LCCP).
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
+              <a href="sustainability.html" class="btn btn--white">Sustainability &amp; Tech</a>
+              <a href="#lccp-calc" class="btn btn--outline-white">Calculate LCCP Savings</a>
+            </div>
+          </div>
+
+          <div class="hero-slider-controls" aria-label="Hero slide controls">
+            <button type="button" class="slider-dot is-active" aria-label="Slide 1"></button>
+            <button type="button" class="slider-dot" aria-label="Slide 2"></button>
+            <button type="button" class="slider-dot" aria-label="Slide 3"></button>
+          </div>
+        </div>
+
+        <!-- Interactive Flagship Equipment Card -->
+        <aside class="hero-showcase-card" aria-label="Featured Equipment">
+          <div class="hero-showcase__top">
+            <span class="badge-pill badge-pill--blue" id="heroStageTag">SVC-1000SY · Coolers</span>
+            <span class="mono" style="font-size:0.78rem;color:var(--brand-green);font-weight:700;" id="heroStageTemp">0ºC to 7.2ºC</span>
+          </div>
+          <div class="hero-showcase__imgwrap">
+            <img id="heroStageImg" src="images/products/svc-1000sy.jpg" alt="SVC-1000SY Visi Cooler">
+          </div>
+          <div class="hero-showcase__specs">
+            <div class="spec-mini-box">
+              <div class="spec-mini-box__k">Capacity</div>
+              <div class="spec-mini-box__v" id="heroStageVol">1000 Ltr</div>
+            </div>
+            <div class="spec-mini-box">
+              <div class="spec-mini-box__k">Refrigerant</div>
+              <div class="spec-mini-box__v" id="heroStageRef">R-134a</div>
+            </div>
+            <div class="spec-mini-box">
+              <div class="spec-mini-box__k">Dimensions</div>
+              <div class="spec-mini-box__v" id="heroStageDim">1200x685x2020</div>
+            </div>
+          </div>
+          <div class="hero-showcase__tabs" id="heroStageTabs"></div>
+          <div style="display:flex;gap:8px;margin-top:12px;">
+            <button type="button" class="btn btn--secondary btn--sm" id="heroStageSpecBtn" data-spec-open="svc-1000sy" style="flex:1;">View Datasheet</button>
+            <button type="button" class="btn btn--primary btn--sm" id="heroStageRfqBtn" data-rfq-add="svc-1000sy" style="flex:1;">+ Add to Quote</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. CORPORATE KPI & CERTIFICATION BAR -->
+    <section class="kpi-strip" aria-label="Company Highlights">
+      <div class="container">
+        <div class="kpi-grid">
+          <div class="kpi-item">
+            <div class="kpi-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+            </div>
+            <div>
+              <div class="kpi-val">Since 1995</div>
+              <div class="kpi-label">Lahore Manufacturing Plant</div>
+            </div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <div>
+              <div class="kpi-val">88 Models</div>
+              <div class="kpi-label">73 Commercial · 15 Household</div>
+            </div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <div>
+              <div class="kpi-val">23+ Countries</div>
+              <div class="kpi-label">Global Export Footprint</div>
+            </div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div>
+              <div class="kpi-val">ISO &amp; CE</div>
+              <div class="kpi-label">9001 · 14001 · 45001 · 13485</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR PRODUCTS (EXACT 11 CATEGORIES + SEGMENT TABS) -->
+    <section class="section section--soft" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Our Products</span>
+            <h2 class="heading-lg">Commercial &amp; Household Product Lines</h2>
+            <p class="lead-text" style="margin-top:8px;max-width:650px;">
+              Select a product category to inspect full technical specifications, capacities, dimensions, and container loading quantities.
+            </p>
+          </div>
+          <div class="wp-tabs" id="homeCategoryTabs" role="tablist" aria-label="Filter product lines">
+            <button type="button" class="wp-tab-btn is-active" data-home-seg="all">All Lines (11)</button>
+            <button type="button" class="wp-tab-btn" data-home-seg="commercial">Commercial (8)</button>
+            <button type="button" class="wp-tab-btn" data-home-seg="household">Household (3)</button>
+          </div>
+        </div>
+
+        <div class="category-grid" id="homeCategoryGrid"></div>
+
+        <div style="text-align:center;margin-top:34px;">
+          <a href="products.html" class="btn btn--primary">Browse All 88 Models in Catalog →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SOME OF OUR CLIENTS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Global &amp; Regional Partners</span>
+            <h2 class="heading-lg">Some of Our Clients</h2>
+            <p class="lead-text" style="margin-top:8px;">
+              Trusted by multinational beverage bottlers, dairy leaders, ice cream brands, supermarkets, and QSR chains.
+            </p>
+          </div>
+          <a href="clients.html" class="btn btn--secondary btn--sm">View All 25 Clients →</a>
+        </div>
+
+        <div class="marquee-wrap">
+          <div class="marquee-track">
+            <div class="client-logo-tile"><img src="images/clients/coca-cola.jpg" alt="Coca-Cola" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/pepsi.jpg" alt="Pepsi" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/nestle.jpg" alt="Nestlé" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/unilever.jpg" alt="Unilever" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/mondelez.jpg" alt="Mondelēz" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/danone.jpg" alt="Danone" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/kfc.jpg" alt="KFC" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/sabroso.jpg" alt="Sabroso" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/dawn.jpg" alt="Dawn" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/gloria.jpg" alt="Gloria Jean's" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/haagen-dazs.jpg" alt="Häagen-Dazs" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/campina.jpg" alt="Campina" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/hype.jpg" alt="Hype" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/mountain-energy.png" alt="Mountain Energy" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/media/hero-overlay-1.png" alt="John Keells Group" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/media/hero-overlay-2.png" alt="SPAR" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/sab.jpg" alt="SAB" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/big.jpg" alt="Big" loading="lazy"></div>
+            <div class="client-logo-tile"><img src="images/clients/pf.jpg" alt="PF" loading="lazy"></div>
+            <!-- Duplicate for seamless loop -->
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/coca-cola.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/pepsi.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/nestle.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/unilever.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/mondelez.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/danone.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/kfc.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/sabroso.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/dawn.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/gloria.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/haagen-dazs.jpg" alt=""></div>
+            <div class="client-logo-tile" aria-hidden="true"><img src="images/clients/campina.jpg" alt=""></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ABOUT VARIOLINE INTERCOOL, VISION, MISSION & CORE VALUES -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <span class="section-kicker">About Varioline Intercool</span>
+            <h2 class="heading-lg">Leading refrigeration engineering &amp; manufacturing excellence</h2>
+            <p class="lead-text" style="margin-top:14px;">
+              Varioline Intercool offers a complete range of refrigeration solutions for the food and beverage industry globally. Having a diverse portfolio of products and services, Varioline is one of the leading brands in the industry and continues to grow in markets served as a result of highly efficient manufacturing capability and continuous focus on researching latest environmentally friendly, energy efficient components and developing attractive product designs.
+            </p>
+
+            <div class="grid-2" style="margin-top:22px;gap:14px;">
+              <div class="wp-card" style="border-left:4px solid var(--brand-blue);">
+                <div style="font-size:0.74rem;font-weight:700;text-transform:uppercase;color:var(--brand-blue);">Our Vision</div>
+                <p style="font-weight:600;margin-top:6px;">“To be the market leader and the preferred choice of customers.”</p>
+              </div>
+              <div class="wp-card" style="border-left:4px solid var(--brand-sky);">
+                <div style="font-size:0.74rem;font-weight:700;text-transform:uppercase;color:var(--brand-sky);">Our Mission</div>
+                <p style="font-weight:600;margin-top:6px;">“Varioline aims to supply quality products while ensuring lowest total cost of ownership.”</p>
+              </div>
+            </div>
+
+            <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px;">
+              <a href="about.html" class="btn btn--primary btn--sm">Company Profile &amp; Global Map →</a>
+              <a href="about.html#certifications" class="btn btn--secondary btn--sm">ISO &amp; Global Certifications</a>
+            </div>
+          </div>
+
+          <div>
+            <div class="wp-card" style="padding:12px;">
+              <img src="images/factory-plant.jpg" alt="Varioline Intercool Manufacturing Plant — Kahna Kacha Road, Lahore" style="border-radius:var(--radius-sm);width:100%;height:300px;object-fit:cover;">
+              <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px;">
+                <div style="text-align:center;padding:10px;background:var(--bg-soft);border-radius:var(--radius-sm);">
+                  <img src="images/about/cv1.png" alt="Excellence" style="height:44px;margin-inline:auto;">
+                </div>
+                <div style="text-align:center;padding:10px;background:var(--bg-soft);border-radius:var(--radius-sm);">
+                  <img src="images/about/cv2.png" alt="Innovation" style="height:44px;margin-inline:auto;">
+                </div>
+                <div style="text-align:center;padding:10px;background:var(--bg-soft);border-radius:var(--radius-sm);">
+                  <img src="images/about/cv3.png" alt="Leadership" style="height:44px;margin-inline:auto;">
+                </div>
+                <div style="text-align:center;padding:10px;background:var(--bg-soft);border-radius:var(--radius-sm);">
+                  <img src="images/about/cv4.png" alt="Service" style="height:44px;margin-inline:auto;">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FEATURED EQUIPMENT GRID -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Featured Equipment</span>
+            <h2 class="heading-lg">Popular Commercial &amp; Household Models</h2>
+            <p class="lead-text" style="margin-top:8px;">
+              Click <strong>Spec Sheet</strong> for full measurements and container loading ratios, or <strong>Compare</strong> up to 3 units side by side.
+            </p>
+          </div>
+          <a href="products.html" class="btn btn--primary btn--sm">View All 88 Products →</a>
+        </div>
+
+        <div class="products-grid" id="homeFeaturedGrid"></div>
+      </div>
+    </section>
+
+    <!-- 7. SUSTAINABILITY & LCCP CALCULATOR -->
+    <section class="section section--soft" id="lccp-calc">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Sustainability &amp; Our Technology</span>
+            <h2 class="heading-lg">Life Cycle Cost Projection (LCCP) &amp; Eco-Tech</h2>
+            <p class="lead-text" style="margin-top:8px;max-width:700px;">
+              Varioline Intercool partners with leading brands to develop components that maximize energy efficiencies while reducing environmental impact—measured through LCCP.
+            </p>
+          </div>
+          <a href="sustainability.html" class="btn btn--eco btn--sm">Read Sustainability Policy →</a>
+        </div>
+
+        <div class="lccp-grid">
+          <div class="wp-card">
+            <h3 class="heading-md" style="margin-bottom:16px;">Calculate Fleet Energy &amp; CO₂e Savings</h3>
+            <div class="calc-control">
+              <label class="form-label" for="calcUnitType" style="display:block;margin-bottom:6px;">Equipment Series</label>
+              <select id="calcUnitType" class="select-field">
+                <option value="cooler">Visi Coolers (SVC-1000SY Series)</option>
+                <option value="conservator">R-290 Conservators (PPG-26F / SGF Series)</option>
+                <option value="meat">Meat &amp; Dairy Chillers (HMC-2400 Series)</option>
+                <option value="freezer">Chest Freezers (3DF-618 / TDF Series)</option>
+              </select>
+            </div>
+            <div class="calc-control">
+              <div class="calc-control__top">
+                <label for="calcFleetSize">Fleet Size</label>
+                <span class="calc-control__val" id="calcFleetVal">50 units</span>
+              </div>
+              <input type="range" id="calcFleetSize" class="range-slider" min="5" max="500" step="5" value="50">
+            </div>
+            <div class="calc-control">
+              <div class="calc-control__top">
+                <label for="calcTariff">Electricity Tariff</label>
+                <span class="calc-control__val" id="calcTariffVal">PKR 48/kWh</span>
+              </div>
+              <input type="range" id="calcTariff" class="range-slider" min="20" max="85" step="1" value="48">
+            </div>
+            <label style="display:flex;align-items:center;gap:10px;padding:12px;border-radius:var(--radius-sm);background:var(--bg-soft);cursor:pointer;">
+              <input type="checkbox" id="calcEmd" checked style="width:17px;height:17px;accent-color:var(--brand-green);">
+              <span style="font-size:0.88rem;font-weight:600;">Include Energy Management Device (EMD) (+14% efficiency)</span>
+            </label>
+
+            <div class="calc-results" style="margin-top:16px;">
+              <div class="calc-stat calc-stat--eco">
+                <div class="calc-stat__label">Annual Energy Saved</div>
+                <div class="calc-stat__value" id="outAnnualKwh">—</div>
+              </div>
+              <div class="calc-stat calc-stat--eco">
+                <div class="calc-stat__label">5-Year TCO Savings</div>
+                <div class="calc-stat__value" id="outFiveYearPkr">—</div>
+              </div>
+              <div class="calc-stat">
+                <div class="calc-stat__label">CO₂e Offset / Year</div>
+                <div class="calc-stat__value" id="outCo2Tons">—</div>
+              </div>
+              <div class="calc-stat">
+                <div class="calc-stat__label">Container Fit</div>
+                <div class="calc-stat__value" id="outContainerLoad" style="font-size:1.12rem;">—</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wp-card" style="display:flex;flex-direction:column;justify-content:space-between;">
+            <div>
+              <h3 class="heading-md" style="margin-bottom:14px;">7 Core Energy-Efficiency Technologies</h3>
+              <div style="display:grid;grid-template-columns:1fr;gap:10px;">
+                <div style="padding:10px 14px;border-radius:var(--radius-sm);background:var(--bg-soft);border-left:3px solid var(--brand-green);"><strong>1. Energy Management Device (EMD)</strong> — Smart load &amp; lighting scheduling</div>
+                <div style="padding:10px 14px;border-radius:var(--radius-sm);background:var(--bg-soft);border-left:3px solid var(--brand-blue);"><strong>2. Electronic Fan Motors</strong> — High-efficiency brushless airflow</div>
+                <div style="padding:10px 14px;border-radius:var(--radius-sm);background:var(--bg-soft);border-left:3px solid var(--brand-blue);"><strong>3. Low Maintenance Condenser</strong> — Dust-resistant heat dissipation</div>
+                <div style="padding:10px 14px;border-radius:var(--radius-sm);background:var(--bg-soft);border-left:3px solid var(--brand-blue);"><strong>4. High Efficiency Glass Doors</strong> — Tempered double-pane Low-E glass</div>
+                <div style="padding:10px 14px;border-radius:var(--radius-sm);background:var(--bg-soft);border-left:3px solid var(--brand-blue);"><strong>5. High Performance Compressor</strong> — Tropicalized heavy-duty cooling</div>
+                <div style="padding:10px 14px;border-radius:var(--radius-sm);background:var(--bg-soft);border-left:3px solid var(--brand-green);"><strong>6. LED Lighting</strong> — Zero-heat high-CRI retail illumination</div>
+                <div style="padding:10px 14px;border-radius:var(--radius-sm);background:var(--bg-soft);border-left:3px solid var(--brand-green);"><strong>7. Eco Refrigerants &amp; Cyclopentane Blowing Agent</strong> — R-290 / R-600a</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. POST-SALES SERVICES & REGIONAL OFFICES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Post-Sales Support</span>
+            <h2 class="heading-lg">Our Services &amp; Nationwide Footprint</h2>
+            <p class="lead-text" style="margin-top:8px;max-width:680px;">
+              Standard operating procedures complying with health, safety, and environmental regulations coupled with rigorous training of our extensive service network personnel ensure quality and efficient services.
+            </p>
+          </div>
+          <a href="services.html" class="btn btn--primary btn--sm">Book Maintenance Service →</a>
+        </div>
+
+        <div class="grid-3">
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--blue">01 · TRAINING</span>
+            <h3 class="heading-md" style="margin-top:12px;">Customer Care Training Program</h3>
+            <p style="color:var(--text-body);margin-top:6px;">Focus on customer service attitudes, behaviors and skills.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--blue">02 · DEPLOYMENT</span>
+            <h3 class="heading-md" style="margin-top:12px;">Product Placement + Installation</h3>
+            <p style="color:var(--text-body);margin-top:6px;">Extensive services for product placement and installation.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--eco">03 · PROACTIVE</span>
+            <h3 class="heading-md" style="margin-top:12px;">Preventive Maintenance</h3>
+            <p style="color:var(--text-body);margin-top:6px;">Preventive maintenance to eliminate the likelihood of product failure.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--blue">04 · REPAIR</span>
+            <h3 class="heading-md" style="margin-top:12px;">Corrective Maintenance</h3>
+            <p style="color:var(--text-body);margin-top:6px;">Product maintenance for unexpected breakdown.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--blue">05 · RENEWAL</span>
+            <h3 class="heading-md" style="margin-top:12px;">Refurbishment</h3>
+            <p style="color:var(--text-body);margin-top:6px;">Extensive cleaning, equipping, or retrofitting of the product.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--eco">06 · DISPOSAL</span>
+            <h3 class="heading-md" style="margin-top:12px;">Disposal</h3>
+            <p style="color:var(--text-body);margin-top:6px;">Orderly placement and distribution of worn out appliances.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CORPORATE CTA BANNER -->
+    <section class="section section--dark" style="background:linear-gradient(110deg, var(--brand-navy) 0%, var(--brand-blue) 100%);padding-block:56px;">
+      <div class="container" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;">
+        <div style="max-width:680px;">
+          <h2 class="heading-lg">Need Commercial Fleet Pricing or Export Quotations?</h2>
+          <p class="lead-text" style="margin-top:8px;">
+            Head Office &amp; Factory: 3-KM Kahna Kacha Road, Kahna, Lahore · +92-42-35978245 · Helpline: +92-311-54-99-999
+          </p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a href="products.html" class="btn btn--outline-white">Explore 88 Products</a>
+          <a href="contact.html" class="btn btn--white">Contact Sales Desk →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/lccp-calculator.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers — Varioline Intercool</title>
+  <meta name="description" content="Varioline Intercool Pakistan (Pvt.) Ltd is always on the lookout for self-motivated and innovative professionals. Submit your CV online.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Careers</span></div>
+        <h1 class="heading-xl">Careers</h1>
+        <p class="lead-text" style="color:#e2e8f0;margin-top:10px;max-width:780px;">
+          Proud of our value-based work environment—harnessing each individual’s unique strengths to achieve engineering excellence.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;">
+          <div style="display:flex;flex-direction:column;gap:18px;">
+            <div class="wp-card">
+              <span class="section-kicker">Working at Varioline</span>
+              <h2 class="heading-md" style="margin-bottom:12px;">Grow With Us</h2>
+              <p style="color:var(--text-body);">
+                Varioline Intercool Pakistan (Pvt.) Ltd is always on the lookout for self-motivated and innovative professionals, who are full of energy and determined on achieving excellence through innovation and hard work. We are proud of our value based work environment. HR team believes that every individual has a different set of competencies that together can create marvels. Keeping this in view we constantly engage in harnessing each other’s strengths and work with harmony to meet our ongoing challenges.
+              </p>
+            </div>
+
+            <div class="wp-card">
+              <h3 class="heading-md" style="margin-bottom:14px;">Key Departments Hiring</h3>
+              <div style="display:flex;flex-direction:column;gap:12px;">
+                <div style="padding:14px;background:var(--bg-soft);border-radius:var(--radius-sm);display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                  <div><strong>Refrigeration R&amp;D &amp; Lab Testing</strong><div style="font-size:0.82rem;color:var(--text-muted);">Kahna Plant, Lahore</div></div>
+                  <button type="button" class="btn btn--secondary btn--xs" data-apply-role="Refrigeration R&D & Lab Testing">Apply</button>
+                </div>
+                <div style="padding:14px;background:var(--bg-soft);border-radius:var(--radius-sm);display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                  <div><strong>Production &amp; Quality Assurance</strong><div style="font-size:0.82rem;color:var(--text-muted);">Kahna Plant, Lahore</div></div>
+                  <button type="button" class="btn btn--secondary btn--xs" data-apply-role="Production & Quality Assurance">Apply</button>
+                </div>
+                <div style="padding:14px;background:var(--bg-soft);border-radius:var(--radius-sm);display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                  <div><strong>HVACR Field Service Technicians</strong><div style="font-size:0.82rem;color:var(--text-muted);">Lahore · Rawalpindi · Faisalabad · Karachi</div></div>
+                  <button type="button" class="btn btn--secondary btn--xs" data-apply-role="HVACR Field Service Technician">Apply</button>
+                </div>
+                <div style="padding:14px;background:var(--bg-soft);border-radius:var(--radius-sm);display:flex;justify-content:space-between;align-items:center;gap:10px;">
+                  <div><strong>Corporate Sales &amp; Export Desk</strong><div style="font-size:0.82rem;color:var(--text-muted);">Regional Sales Offices</div></div>
+                  <button type="button" class="btn btn--secondary btn--xs" data-apply-role="Corporate Sales & Export Executive">Apply</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="wp-card" id="careerForm">
+            <span class="section-kicker">Apply Online</span>
+            <h3 class="heading-md" style="margin-bottom:16px;">Submit Your CV</h3>
+            <div class="form-grid">
+              <div class="form-group"><label class="form-label" for="carName">Your Name</label><input id="carName" class="input-field" required placeholder="Full Name"></div>
+              <div class="form-group"><label class="form-label" for="carEmail">Your Email</label><input id="carEmail" type="email" class="input-field" required placeholder="name@email.com"></div>
+              <div class="form-group form-group--full"><label class="form-label" for="carSubject">Subject</label><input id="carSubject" class="input-field" required placeholder="Position or Department"></div>
+              <div class="form-group form-group--full"><label class="form-label" for="carCv">Your CV attachment</label><input id="carCv" type="file" class="input-field" accept=".pdf,.doc,.docx"></div>
+              <div class="form-group form-group--full"><label class="form-label" for="carMsg">Your message (optional)</label><textarea id="carMsg" class="textarea-field" rows="4" placeholder="Brief summary of your skills and experience..."></textarea></div>
+            </div>
+            <button type="submit" class="btn btn--primary" style="margin-top:16px;width:100%;">Submit Application →</button>
+            <div id="careerSuccess" style="display:none;margin-top:14px;padding:12px;border-radius:var(--radius-sm);background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;font-size:0.9rem;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.querySelectorAll("[data-apply-role]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sub = document.getElementById("carSubject");
+        if (sub) {
+          sub.value = btn.getAttribute("data-apply-role");
+          sub.focus();
+        }
+      });
+    });
+
+    document.getElementById("careerForm")?.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const box = document.getElementById("careerSuccess");
+      box.style.display = "block";
+      box.innerHTML = `<strong>Application Received!</strong> Thank you, ${document.getElementById("carName").value}. Our HR team will review your CV.`;
+      window.VariolineApp?.showToast("Application submitted to Varioline HR");
+      this.reset();
+    });
+  </script>
+</body>
+</html>

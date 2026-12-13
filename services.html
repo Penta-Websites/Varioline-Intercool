@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Varioline Intercool</title>
+  <meta name="description" content="Varioline Intercool post-sales services: Customer Care Training Program, Product Placement + Installation, Preventive Maintenance, Corrective Maintenance, Refurbishment, and Disposal.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Services</span></div>
+        <h1 class="heading-xl">Our Services</h1>
+        <p class="lead-text" style="color:#e2e8f0;margin-top:10px;max-width:780px;">
+          Varioline Intercool offers various post-sales services to ensure smooth running and provide a satisfying experience of our products to our customers.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="lead-text" style="max-width:860px;margin-bottom:32px;">
+          Standard operating procedures complying with health, safety and environmental regulations coupled with rigorous training of our extensive service network personnel ensure quality and efficient services. The company provides the following services <em>(may differ location to location)</em>:
+        </p>
+
+        <div class="grid-3">
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--blue">01 · TRAINING</span>
+            <h2 class="heading-md" style="margin-top:12px;">Customer Care Training Program</h2>
+            <p style="color:var(--text-body);margin-top:8px;">Focus on customer service attitudes, behaviors and skills.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--blue">02 · PLACEMENT</span>
+            <h2 class="heading-md" style="margin-top:12px;">Product Placement + Installation</h2>
+            <p style="color:var(--text-body);margin-top:8px;">Extensive services for product placement and installation.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--eco">03 · PREVENTIVE</span>
+            <h2 class="heading-md" style="margin-top:12px;">Preventive Maintenance</h2>
+            <p style="color:var(--text-body);margin-top:8px;">Preventive maintenance to eliminate the likelihood of product failure.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--blue">04 · CORRECTIVE</span>
+            <h2 class="heading-md" style="margin-top:12px;">Corrective Maintenance</h2>
+            <p style="color:var(--text-body);margin-top:8px;">Product maintenance for unexpected breakdown.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--blue">05 · RETROFIT</span>
+            <h2 class="heading-md" style="margin-top:12px;">Refurbishment</h2>
+            <p style="color:var(--text-body);margin-top:8px;">Extensive cleaning, equipping, or retrofitting of the product.</p>
+          </div>
+          <div class="wp-card">
+            <span class="badge-pill badge-pill--eco">06 · DISPOSAL</span>
+            <h2 class="heading-md" style="margin-top:12px;">Disposal</h2>
+            <p style="color:var(--text-body);margin-top:8px;">Orderly placement and distribution of worn out appliances.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="grid-2" style="align-items:start;">
+          <div>
+            <span class="section-kicker">Service Dispatch</span>
+            <h2 class="heading-lg">Request Post-Sales HVACR Support</h2>
+            <p class="lead-text" style="margin-top:10px;">
+              Call our nationwide helpline or log a preventive/corrective service ticket directly with our service operations desk.
+            </p>
+            <div class="wp-card" style="margin-top:20px;border-left:4px solid var(--brand-blue);">
+              <div style="font-size:0.78rem;font-weight:700;text-transform:uppercase;color:var(--brand-blue);">Helpline</div>
+              <div class="heading-md" style="margin-top:4px;"><a href="tel:+923115499999">+92-311-54-99-999</a></div>
+              <div style="font-size:0.86rem;color:var(--text-muted);margin-top:6px;">Lahore · Rawalpindi · Faisalabad · Karachi</div>
+            </div>
+          </div>
+
+          <form class="wp-card" id="serviceTicketForm">
+            <h3 class="heading-md" style="margin-bottom:16px;">Log a Service Request</h3>
+            <div class="form-grid">
+              <div class="form-group"><label class="form-label" for="srvName">Contact Name</label><input id="srvName" class="input-field" required placeholder="Full Name"></div>
+              <div class="form-group"><label class="form-label" for="srvPhone">Phone / Mobile</label><input id="srvPhone" class="input-field" required placeholder="+92-300-0000000"></div>
+              <div class="form-group">
+                <label class="form-label" for="srvCity">City</label>
+                <select id="srvCity" class="select-field"><option>Lahore</option><option>Rawalpindi</option><option>Faisalabad</option><option>Karachi</option><option>Other City</option></select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="srvType">Service Type</label>
+                <select id="srvType" class="select-field"><option>Preventive Maintenance</option><option>Corrective Maintenance</option><option>Product Placement + Installation</option><option>Refurbishment</option><option>Customer Care Training Program</option><option>Disposal</option></select>
+              </div>
+              <div class="form-group form-group--full"><label class="form-label" for="srvModel">Model(s) &amp; Quantity</label><input id="srvModel" class="input-field" placeholder="e.g. SVC-1000SY (3 units)"></div>
+              <div class="form-group form-group--full"><label class="form-label" for="srvNotes">Location &amp; Details</label><textarea id="srvNotes" class="textarea-field" rows="3" placeholder="Outlet address and issue description..."></textarea></div>
+            </div>
+            <button type="submit" class="btn btn--primary" style="margin-top:16px;width:100%;">Submit Service Request →</button>
+            <div id="serviceTicketSuccess" style="display:none;margin-top:14px;padding:12px;border-radius:var(--radius-sm);background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;font-size:0.9rem;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/products-data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("serviceTicketForm")?.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const ticketId = "VS-" + Math.floor(100000 + Math.random() * 900000);
+      const box = document.getElementById("serviceTicketSuccess");
+      box.style.display = "block";
+      box.innerHTML = `<strong>Ticket Logged: ${ticketId}</strong> — Our ${document.getElementById("srvCity").value} service desk has received your ${document.getElementById("srvType").value} request.`;
+      window.VariolineApp?.showToast(`Service Ticket ${ticketId} logged`);
+      this.reset();
+    });
+  </script>
+</body>
+</html>
